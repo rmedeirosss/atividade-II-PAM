@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.RafaelaPAMIIAPIIBIMII">
         <activity
+            android:name=".UsuarioActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
