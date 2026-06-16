@@ -12,7 +12,7 @@
         android:id="@+id/editLogin"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Login"/>
+        android:hint="Login" />
 
     <EditText
         android:id="@+id/editSenha"

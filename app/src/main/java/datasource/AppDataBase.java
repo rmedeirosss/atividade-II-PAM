@@ -1,5 +1,6 @@
 package datasource;
 
+import android.content.ContentValues;
 import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
@@ -30,4 +31,18 @@ public class AppDataBase extends SQLiteOpenHelper {
         db.execSQL("drop table "+ ClienteDataModel.TABELA);
 
     }
+    /*
+    Esse metodo insert é um metodo de classe SQLiteOpenHelper
+    Ela pega um nome de tabela e um objeto ContentValues e tenta inserir o registro
+    na tabela. Se conseguir, retorna maior que zero e o retorno fica verdadeiro.
+    Esse retorno é retornado para o controller que emite uma mensagem ao usuario se
+    conseguiu ou nao inserir o registro.
+     */
+
+    public boolean insert(String tabela, ContentValues dados){
+        db=getWritableDatabase();
+        boolean retorno = false;
+        return db.insert(tabela, null, dados)> 0;
+    }
+
 }
